@@ -1,0 +1,16 @@
+{
+  "name": "studio-hub",
+  "version": "0.1.0",
+  "description": "Artist-first desktop & mobile command center for ChatGPT Codex, Antigravity, visual contact sheets, project roadmaps, Oura/training telemetry, and PC RAM monitoring.",
+  "type": "module",
+  "main": "server.mjs",
+  "author": "Dmitriy Golovinov (goldwerks)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.mjs",
+    "build:exe": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-exe.ps1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

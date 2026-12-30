@@ -1,0 +1,17 @@
+{
+  "name": "Studio Hub",
+  "short_name": "Studio Hub",
+  "description": "Artist-first command center for ChatGPT Codex, Antigravity, PureRef-style visual contact sheets, project roadmaps, Oura/Intervals training telemetry, and PC RAM monitoring.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090a0f",
+  "theme_color": "#090a0f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
